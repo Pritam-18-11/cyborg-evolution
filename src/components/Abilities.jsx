@@ -11,12 +11,48 @@ import {
 } from 'react-icons/hi2'
 
 const ABILITIES = [
-  { id: 'neural', icon: HiOutlineCpuChip, title: 'Neural Intelligence', description: 'Thought-speed decisions via a synthetic neural mesh.' },
-  { id: 'quantum', icon: HiOutlineBolt, title: 'Quantum Processing', description: 'Parallel computation across infinite probability states.' },
-  { id: 'vision', icon: HiOutlineEye, title: 'Smart Vision', description: 'Augmented perception that reads the world in real time.' },
-  { id: 'nano', icon: HiOutlineBeaker, title: 'Nano Technology', description: 'Self-repairing microscopic systems in every cell.' },
-  { id: 'memory', icon: HiOutlineCircleStack, title: 'AI Memory', description: 'Infinite recall, indexed instantly, forgotten never.' },
-  { id: 'defense', icon: HiOutlineShieldCheck, title: 'Cyber Defense', description: 'Adaptive firewalls that think faster than the threat.' },
+  {
+    id: 'neural',
+    icon: HiOutlineCpuChip,
+    title: 'Neural Intelligence',
+    description:
+      'Thought-speed decisions powered by a synthetic neural mesh, fused directly with human cognition for instant reasoning. Every impulse is processed, filtered and understood before the body even reacts, turning raw instinct into calculated intelligence.',
+  },
+  {
+    id: 'quantum',
+    icon: HiOutlineBolt,
+    title: 'Quantum Processing',
+    description:
+      'Parallel computation across infinite probability states, solving problems no classical mind could untangle alone. Entire futures are simulated and compared in the time it takes to blink, letting the cyborg act on the single best outcome.',
+  },
+  {
+    id: 'vision',
+    icon: HiOutlineEye,
+    title: 'Smart Vision',
+    description:
+      'Augmented perception that reads the world in real time, layering data, depth and context over every glance. Faces, objects, distances and threats are identified instantly, turning ordinary sight into a constant stream of insight.',
+  },
+  {
+    id: 'nano',
+    icon: HiOutlineBeaker,
+    title: 'Nano Technology',
+    description:
+      'Self-repairing microscopic systems living in every cell, healing damage before it is even consciously felt. Wounds close, tissue regenerates and fatigue resets, keeping the body running at peak condition around the clock.',
+  },
+  {
+    id: 'memory',
+    icon: HiOutlineCircleStack,
+    title: 'AI Memory',
+    description:
+      'Infinite recall, indexed instantly and cross-linked forever, so nothing important is ever truly forgotten again. Every memory stays sharp and searchable for a lifetime, free from the fading and distortion of a purely biological mind.',
+  },
+  {
+    id: 'defense',
+    icon: HiOutlineShieldCheck,
+    title: 'Cyber Defense',
+    description:
+      'Adaptive firewalls that think and evolve faster than any incoming threat, guarding both mind and machine. Every intrusion attempt is studied, countered and learned from, making the system stronger with each attack it survives.',
+  },
 ]
 
 const RADIUS = 54

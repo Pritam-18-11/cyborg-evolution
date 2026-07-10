@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { FaGithub, FaTwitter, FaLinkedin, FaDiscord } from 'react-icons/fa'
 
 const SOCIALS = [
-  { icon: FaGithub, label: 'GitHub', href: '#' },
+  { icon: FaGithub, label: 'GitHub', href: 'https://github.com/Pritam-18-11/cyborg-evolution.git' },
   { icon: FaTwitter, label: 'Twitter', href: '#' },
   { icon: FaLinkedin, label: 'LinkedIn', href: '#' },
   { icon: FaDiscord, label: 'Discord', href: '#' },
@@ -39,6 +39,8 @@ export default function Footer() {
               <motion.a
                 key={label}
                 href={href}
+                target={href.startsWith('http') ? '_blank' : undefined}
+                rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
                 aria-label={label}
                 whileHover={{ y: -4, scale: 1.1 }}
                 transition={{ type: 'spring', stiffness: 300, damping: 15 }}
